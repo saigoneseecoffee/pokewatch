@@ -27,7 +27,7 @@ health:
 
 sources:
   target:
-    enabled: true
+    enabled: false                     # Target chặn máy GitHub (HTTP 435) — tắt
     search_terms: [pokemon elite trainer box, pokemon booster bundle,
                    pokemon booster, pokemon ultra premium collection]
     tcins: []                          # thêm mã TCIN cụ thể nếu muốn (số trên link target.com/.../A-12345678)
@@ -60,10 +60,15 @@ sources:
       - name: TCG Drop Radar
         url: https://buttondown.com/tcgdropradar/rss
         all_items: true                # báo mọi bài
+      - name: Google News (drawing/restock)
+        url: "https://news.google.com/rss/search?q=pokemon+tcg+(drawing+OR+restock+OR+preorder+OR+raffle+OR+%22pokemon+center%22)+when:3d&hl=en-US&gl=US&ceid=US:en"
+      - name: Google News (Massachusetts)
+        url: "https://news.google.com/rss/search?q=pokemon+cards+(Massachusetts+OR+Boston+OR+Quincy+OR+Braintree+OR+Weymouth)+when:7d&hl=en-US&gl=US&ceid=US:en"
+        all_items: true
+      # Các nguồn dưới chặn máy GitHub — để tắt
       - name: PokeBeach
         url: https://www.pokebeach.com/feed
-      - name: Reddit r/boston (pokemon)
-        url: https://www.reddit.com/r/boston/search.rss?q=pokemon&restrict_sr=1&sort=new
-        all_items: true
-      - name: Reddit r/PokemonTCG (restock/drawing)
-        url: https://www.reddit.com/r/PokemonTCG/search.rss?q=restock+OR+drawing+OR+raffle&restrict_sr=1&sort=new
+        enabled: false
+      - name: Reddit r/PokemonTCG
+        url: https://www.reddit.com/r/PokemonTCG/search.rss?q=restock+OR+drawing&restrict_sr=1&sort=new
+        enabled: false

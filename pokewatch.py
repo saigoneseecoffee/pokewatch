@@ -393,6 +393,8 @@ def build_sources(cfg: dict):
     fc = srcs.get("feeds", {})
     if fc.get("enabled", False):
         for f in fc.get("urls", []):
+            if not f.get("enabled", True):
+                continue
             out.append((f"feed:{f['name']}", make_feed_source(f, fc.get("alert_keywords", [])), f))
     return out
 
