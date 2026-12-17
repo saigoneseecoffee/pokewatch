@@ -1,1 +1,89 @@
-{"available": {}, "feeds_seen": {}, "health": {}}
+{
+ "available": {},
+ "daily": "2026-12-17",
+ "feeds_seen": {
+  "feed:Google News (Massachusetts)|feed:CBMiVEFVX3lxTE5kYjZRdldRRlJpRm5IRlAtWE1Pc2tJRm80Mm43ajBjbnBnR1JzdWxoXzF1Yl9sdEdCUElTVkZJdDZSSVNRTElKbUs4aTZhNzlNM0VfSg": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiYEFVX3lxTE1FdWRQZlVNb0JFbkFSSE1XbzBhV0FlOTM3SU0tUDRFc3FWaUNpOXZCQmxlWHhacTFBLXpXNEtVcU96YkRMTnVaLTBOa2NTb3lRYzBtLVJ2S2V3RklVQ3NFRA": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiYEFVX3lxTE53YXFOelZUUE9xRG41OWxwb2dNTGNTVDhrbl9DZE5pM0RhNF9GVzgzRUZUTU5YSk9HeW9rcjMtWmFXSG5QaWdNd19fMDZoM2tYb1RMdm9lSG9fZWk3OUhneQ": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiYEFVX3lxTE5MT3l3eUFfS0FoVS1SZDc1ekRnS0JPNjhncVpaemJSWFgxd25weldvSXNZYm1WSVhqTDlyUnV2bXU0bWg0TmZjb3Z0V2FoZWVzYkdleVFRcldkeE9JWlNfeA": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiYEFVX3lxTE83S1JsWVdKdDBvX193NG9ERnJPS01ENUxhUWxoNThLUnlSSHltalljZHA3Zk9YR2drVEQxOXFPaEN0Y1laMVhidjIwQktCVi1CcUNUU2ZFZDBfdXlDMDA2eA": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiYEFVX3lxTE9JeE84aWpGY1lodkR0NFM2Q05abldoRFBxNzlBbjd3MXBlOUZpbHRvRVp3WUJOZV83d2FjQjNBOGtwc25neHQ0TlRMcWxGVU0xcm1ncHhiTWZPNG83VzlubQ": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiYEFVX3lxTFA0Y2htM1liLVpBWm5DTHV4bENCVWdLSzR2ZjBscGJsQ2VGYS1LLTEtNzVVM0RGSEVWMjg1M1dVNDEtZ1BoNXJfNm9wT19zWnUwbFRlbkpzUTVvQmhNcUJ4ZQ": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiYEFVX3lxTFA5VnJ0eDJVUFR3WWd3UHdLd2hlSXpZcnUxLWw2Y2NUbEwydzF6TTFzNUJTRUNTM19fMy1Ib3RDRUpTVUE0OERnaEpoUnpVQVlrT3FPcXVnRUc4WW1zQ1V1QQ": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiYEFVX3lxTFBiTi02Vy1kbUp6elB5M1IyMEgyLU9sNEFnc29ia0JfUU85UkhRSXNmM1UwbGVseWE5SHlwZ050MkdEQmVSM09mdlpwelhENjBFNXM1WXNJUTFUNFZxS2NQVQ": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiZ0FVX3lxTFBZaDdYa19ybE8yN2VQQWxQblpralExZkZhbENsakgxb1ZSTFBQNGJxbWxTY0oyQURyVVdfUGdWRC1XdHhQLTVYY1pVOVZFZERzY2xuektKRUhDQlhwQXlrTFhrY0dCVnc": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMia0FVX3lxTE9KWGk1cS1kNmpfZDFFMUhGYmdOeVZ2REo3N0duajJvcmN0ZVQ4WlktaGlGbkM5NlMtRjhJN0FnQndudURXMFhIZmRyRXFGNUg5b2JveXVKQzRMdmRYZzZZQ00yYU5PdFZUd2JR": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMia0FVX3lxTE9TeXRRWTNzS2lmci1PS3hnX3EwazUzaFRKZlpiV29DbWJkU29INzlhdDlOaXhZQUVfeTRHU0xMYWJUdG50OW93ZEUzMkdsRl9WMl9mdDRrekt2RXZndnhuTHd5VHowdEt4LUNJ": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiaEFVX3lxTFA5eC12QXQ2NGFRbmtub25QM2NwLWc2RkFZZnZwdkNxV3RoWWowR21zRGpZTkg2SkwwQUJSYVljSmpRcmd1UU53Rm93REs2Qmsyd3AwWnVMcUhvdkNkaHY5Rzdrakc0Ukxu": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMid0FVX3lxTFAyaWdjaVJGY25aSjFjbTFNOGRoUGpscWdLYTZwNUc4UElPRzJ4YW9JRGlNOHZyYnJYWG5QQ1Jrei1rSF8xMWFwUnpqOTRDSmROWHJlM3AtMjdZYzVOQVl5MldrcjJHaXdYTE93YkVaNEFYS3hwLTl3": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMidkFVX3lxTE5CTXVEd3JYVEVicU5BSUVCYnNuUU93SW8wZjFVVlRiX3lyT0VmYTR4MWJUT1I0MzhDQzBsZ2p0TkJQZW90VUQxUjBMS1dKeWZJaWpfX3Zfc1djSktOMGhUSERkVTM5RlBYNnl2LTdPRk1keHJsaWc": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiggFBVV95cUxQb2NJQS1samlldVJDS3g3VUdVNFcteXlWNl9waUpqUk5mMENwMzVGNUFKZG12LWlpU0tFdTROelJnejc2eFpHbVZweGczZlZlWVJxNlA1eXdSNjBGdWFqSm5jVElmSGJISUtoUGRIbDgyMDhYU0lhNnktVnpyWU1iRUtR": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMihAFBVV95cUxONlVGVi0yTU9OYnNxWHlPTTFkN3V1VVBpTkdoWl9mcGxFS0JPbExIVXF5czVoaks2TmZfakREQXUxV0hVZHhTeVEyS3lWTUJyQjN3S3FiOFQtam53SmViZ09KRDMyRGRVampSeUN4SXpCX3k4YXJzVWt6X1luZTRXdmhRLW0": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMihAFBVV95cUxPSFlPZGRvM0k5d3FOeVhEYnR5VFJ3TEFfWGlfZzdiNkhsSWQzbUpqT1B0dGYxeExHUGhOTF9DaGZxcnBtRzlMaGZlaW0tZzdyMm9Ib085bjVwcEVYX1BfU0NhSjI3OFQzOXRPN090R0dYN0Jfam5lSllWM0VrM1U1dHQzVTI": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMihAFBVV95cUxQLUtoNXF6VWxEcjFqUy02N2RHMGtsSmx5cmNNeFBIYlBLdlp5SkFYb212NlNuQVlOa2RGTWxIZ0VJV2tuMUQxUng0NUZ3aTBONmNNeUJNeGd6SnlLd2Zkbldhb05PbEN6ZTZNR3JMUDRYb2ZjSDBjZGRSMHpENnhiNG5yNWI": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMihAFBVV95cUxQbFRuUmFzUUhWcVR5TmpBaGRkcG1WdExOQjBHRzQzYzlyQjZpdWJkOXhibmEzcmZWVU9ZRUo1NXR4T0FxTFlaaTRoY1NNTWw5WVpBSktXdVA1Wk5MM3pBcHVadDRTQUFUTVd1QzRjZV9ZYlBmRDJ3TEg1VzhBa1FiU1oyRVA": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMihgFBVV95cUxQMExwTEIwYmRoakhMYnpvMTdZdkZSam1TbkVsSUV1dFBVSHpSU3JBemFtQzRTREU2bFJIdFFPY0NTYU1ZQV8ySUFJaVF3TTg4bkQ1RUtrYmhRWTJVYnZCSEdPbFZNQ1ZJamNUcnJfZEc0QUVkYkpqVUlqamh1ZGtzMDdtZDZ0dw": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiiAFBVV95cUxQSHNXTU9kTzFyLThsVXB1a1B0MEVtWGdwZFA0bHhvWXBXN1g4Nm5qZmEyVXNhdUwwTkNKZzBwSkVYZDJDZ0ZveTFKTnF3NnJ2UlFIWVVSNlZENEJTc2dBZDktUm9PbGxpdmlYeGVtMFdmclNHd3d4SnRueWp2YXhKYVZQMGwtVmZJ": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMijAFBVV95cUxPVlR3TEcybndZN1Flc2s3NGtQc2Y1Z1VEWlpYQ1p4OGJyOFRrYXlWN2pwVngtTEE0WkRROWpqenJsRHdyS2w5bk1PVlJMT1ViM0Z5UHhJWGs0MWIyV19uSEdHdENzYVJtc1haMHpjUVhzaER1RU5vNC0zanBncDZqR3I1b200Zkg5SjJWYQ": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMingFBVV95cUxPc1MwVk8zNWp1RFBWMjIycmEyZkhJLTg2RjhKU2FFcklDZUJOOWI5QmxsNGViV2l1dDY2Mi12a3lIMkwxNmtMTEZVYmkzanliUnJuTElGeHZWaGRvbVJkM3NDajZNbndJM21zaFdwMjlpM3lkUnJkVmpvWDE5aGp4djJrWG5tTkJLUFE3M2tIcWJtcnVLVVhBaDY5ZXhVdw": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMipAFBVV95cUxNUGFocWF3SnJEUU5pbzRzWGk2djlwRzA4Wng1dTRINUlnOGFaY296enFBaU5PNkhCdXBhUlJDQ3A3QUdNc1hNaFVvU0tVb3hrLU1KcGJfVnp3MzRzMUIzZjJLa0pkSDU0UUh6U2V3c19IWlQ0NjBoV1ZraHhHbG4tTmtCenBnR3FkMnBuSFpCUHV2Y3I0c1YxREw5WEdDT1FqaHNfTA": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiqAFBVV95cUxQc3A2MUZjSUE0T2g1cnhSbW80cmtfZEN3REVQZ2tCQTVVSWZSNzN6TGdpOE1pbHk2SGpYb1VhbW94Ykk2ZkJDcl9mYUM5emV6X0ZGdU9yd2ZyZnRCVlN3NHVwVXUzYTVSTVZ2amVEeDRlUm04Wkl1eHNwUEkzWHdYS1FsQV9SdkRBQWdTV3FyNm54bVZndjItSHpnLWxRSmpvOWZLRlVpelU": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMisgFBVV95cUxNVmNZOWRMY3JiZ0hhN09Td1JzNUdTc2xVYmRSeTR5NXc2akloaDU1RW1IYVZVTDBvUHB0Rl9DYlhnSjY2NXNNTXRuR18xbWE1alNIUk45Y3lxNzhvUUpaWlRxTTBRYU5JSjFIN1dKMHdKVkgtSUtRTVZwanhObHpXd3JVbHYwcGJrVk1Zb1RadXh1c0thbnRTdXhTckJkUUxnVnZFSXd5Q0Jzclc4ZmRwUllR": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMisgFBVV95cUxORjlMeFhQR1I0aDRRRmFKOU5ESEg2eWFFRmxOU25ob3EzbnVBeDZCUnJuUW1EVk4xU281N3NOYmNJQUk0Y25rVTg4WHlZUmVuaFV5aDNpcDY0blN6Qm85aWVIamxHUHAtSTliS2FXWVViRVdhVWVxQmRBUno4TC1NQzByU1NTcGZEcnVIRElBcHVjSnNpMk5IQmt3eXJ3RzkybVUwTm9PVkVQMnU5VldXVURn0gHGAUFVX3lxTE1mei1WRVV2MnhMaFlvU0dpQ2FIZjdyY1lLX2pxa3c2NnlZQ0hRUGlQZVNISmsxRkU4cjU0NGtMQzMxbU1lRmlXNkRXOC1kMkdISURmcWpjUE85cjBZTWdSZUFqb09YaFl1Ri0xdXJBOTdyOFNsemxDS0JHRTVMcFdZRzRIN3kydEN4d2cwa1k0WENQb1E4dF9pUVlSNldSWHU5UDFuNmNDR1dCbEN6RlYtSEZNUC1NelY4aHRwWGlMOVRYX3R2Zw": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMiwAFBVV95cUxOamtEMDZWeGE4c0EtandHQk9wckhTUHQxZV8tekRQbDVUcndFYkl4SEpmT0dvNFBybk8wdTF4Mzh6Mkg3NE5SQjhBczNwTWxnR09NQUhCUzN5Vy1wX09HcFF2UFVJVU5XTGZQMVFiUVJJN0dNUU9UTlZTUmZFNWRpcUthc0FoNzluQkZ6SVFncGVoaXljOWV2SzFZdHo2anBZTkJDY0V3Qk5ESmR0UDBlYVJlbENOQzFzaDZvb1lOQm8": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (Massachusetts)|feed:CBMixgFBVV95cUxOWmd1U2Y1MW50RlBXT3hGTGxNc0xDSUQwLTZsX0FkcnMwQUpETkpGelBNVzRmVnA5QU5RdnNRaVRCcHNOUDRFdDdIUlpKcnRCTGxpRWRpUmpadkd2UGI1RU9LT3JXOVNNZDVXcWVrMFNBODJiUUgxQkFBYTE1SWRxUDRlUG9fYWpKUE1jY0xhRzhkOEh1UFhZeWlnaWJ2NXhuSTNoNEFVc09pc0pfQ1JGOTN3aVprbFFYQjd2eXAwUXJqaXFDUkE": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (drawing/restock)|feed:CBMikgFBVV95cUxPOEItcVJDS2NIRy12N19OM1BYUHJYRHZkZTVsMTJZYXpDWlRjSXhSdVdHZ2NleFVOUTItVW11U1hQSHdJTzZ1X28yaWlKb2h1TWtHT3dQOGhfbkNQRWFCNkJEWVkwMU9VaGV2VVFoaGd1bVhsM1ZQd0VOUjJOaTdhRjdjSGRsSmU5QXN2VXNKSXVrUQ": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (drawing/restock)|feed:CBMikwFBVV95cUxNNjFxY3VMdE82VTJLNzlPQk5jbXE1VTZqbGNnaXhzeVhzQWZkMmFaalprREducXJ5MUhBeWxvXzc2S0xLVExwN2Vrajc4cG1sRlp3T1N6Q1gyMGNmUEVfOE12MDRmR2JUbE1HS29TV1JtREhXOEFOakZHd3F0YUNaTUw3MmUtazkwMnpacDlkLUpjX1U": "2026-12-17T13:58:35.633982+00:00",
+  "feed:Google News (drawing/restock)|feed:CBMiwgFBVV95cUxQNEVpQ2txY1lHUThOaENsQmRoRklVek56bmNLR2xKOFB0WHdxQnRxRzZ0X2E2VlZIam5YaFRSWWZGbVZudEtsb18tSktzemU2U3g5X1YySFVMeVF1YmFFay1DOGRpZl8zRTU3SXJaR21BVlN4OXRQTEppOEZ6d1JBWl9xXzlqZmwxZHpMQTdXZFhKVVh2N0FzVzVPVW1wcXVPYjBwU3ZwYWYtLW9yM3hKRy1BX09hOG03VzY5bWNUX1g2UQ": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/amazon-invite-30th-celebration-etb-at-8999/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/best-buy-prismatic-evolutions-etb-invites-are/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/costco-upc-2-pack-watch-the-next-pokemon-release/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/delta-reign-build-battle-hits-stores-friday/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/pokemon-center-delta-reign-stock-is-loaded/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/pokemon-center-queue-is-live-right-now-6832/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/pokemon-center-queue-is-live-right-now/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/pokemon-center-queue-just-opened-delta-reign/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/rgb-mew-vs-mewtwo-fur-the-3k-secret-and-the-pull/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/sams-club-30th-celebration-drawing-is-open-again/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/target-30th-celebration-drop-window-sept-11-at/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/target-drawings-still-open-30th-celebration-upcs/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/target-just-started-pokemon-drawings-entries/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/target-restocked-30th-celebration-this-morning/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/walmart-drawing-sept-23-at-5pm-et-knock-out-first/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et-9154/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et-9687/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-is-open-now-closes-6pm-et/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-today-5-6pm-et-30th/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-wednesday-5-6pm-et-30th/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drawing-wednesday-5-6pm-et-delta/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/walmart-pokemon-drop-enter-5-6-pm-et-tonight/": "2026-12-17T13:58:35.633982+00:00",
+  "feed:TCG Drop Radar|feed:https://buttondown.com/tcgdropradar/archive/walmart-prismatic-drawing-just-closed-etb-69-spc/": "2026-12-17T13:58:35.633982+00:00"
+ },
+ "health": {
+  "bestbuy": {
+   "fails": 0,
+   "warned": false
+  },
+  "feed:Google News (Massachusetts)": {
+   "fails": 0,
+   "seeded": true,
+   "warned": false
+  },
+  "feed:Google News (drawing/restock)": {
+   "fails": 0,
+   "seeded": true,
+   "warned": false
+  },
+  "feed:TCG Drop Radar": {
+   "fails": 0,
+   "seeded": true,
+   "warned": false
+  },
+  "pages": {
+   "fails": 0,
+   "warned": false
+  }
+ },
+ "heartbeat": "2026-12",
+ "started": true
+}
