@@ -1,0 +1,69 @@
+# PokéWatch — cấu hình. Sửa file này ngay trên GitHub (bấm cây bút) là xong.
+
+# Khu vực: South Shore + Quincy
+area:
+  center_zip: "02190"      # South Weymouth
+  radius_miles: 25
+  # Chỉ báo cửa hàng nằm ở các thị trấn này (để trống [] = không lọc)
+  towns: [Quincy, Braintree, Weymouth, South Weymouth, East Weymouth, North Weymouth,
+          Hingham, Hull, Cohasset, Scituate, Norwell, Hanover, Rockland, Abington,
+          Whitman, Holbrook, Randolph, Avon, Stoughton, Brockton, Hanson, Pembroke,
+          Marshfield, Duxbury, Kingston, Plymouth, Halifax, Easton, Milton]
+
+# Sản phẩm muốn săn
+products:
+  must_contain_any: [pokemon]          # tên SP phải có chữ này (é tự đổi thành e)
+  include: [elite trainer box, etb, booster bundle, booster box, booster pack, booster,
+            ultra premium collection, upc, bundle]
+  exclude: [sleeve, binder, portfolio, plush, figure, toploader, playmat, dice,
+            deck box, card case, code card, empty, lego, squishmallow, costume, shirt]
+
+discord:
+  ping_everyone_for_instore: true      # @everyone khi có hàng tại cửa hàng
+  max_alerts_per_run: 25
+
+health:
+  warn_after_failures: 8               # lỗi liên tiếp ~2 tiếng thì báo nguồn bị chặn/hỏng
+
+sources:
+  target:
+    enabled: true
+    search_terms: [pokemon elite trainer box, pokemon booster bundle,
+                   pokemon booster, pokemon ultra premium collection]
+    tcins: []                          # thêm mã TCIN cụ thể nếu muốn (số trên link target.com/.../A-12345678)
+    max_items: 40
+
+  bestbuy:
+    enabled: true                      # cần secret BESTBUY_API_KEY (miễn phí, developer.bestbuy.com)
+    alert_online: true
+    max_items: 40
+
+  # Theo dõi trang sản phẩm cụ thể (Walmart, Costco, CVS, Pokémon Center...).
+  # Dán link sản phẩm vào. Những trang này hay chặn bot — nếu bị chặn hoài bot sẽ báo.
+  pages:
+    enabled: true
+    items: []
+    # - name: Costco Pokémon bundle
+    #   retailer: costco
+    #   url: https://www.costco.com/....product.4000xxxxx.html
+    # - name: Walmart ETB
+    #   retailer: walmart
+    #   url: https://www.walmart.com/ip/123456789
+
+  # Tin drop / drawing / pre-order từ các nguồn miễn phí
+  feeds:
+    enabled: true
+    alert_keywords: [drawing, raffle, lottery, queue, pre-order, preorder, restock, restocked,
+                     drop, in stores, costco, target, walmart, best buy, cvs, pokemon center,
+                     massachusetts, boston, quincy, braintree, weymouth]
+    urls:
+      - name: TCG Drop Radar
+        url: https://buttondown.com/tcgdropradar/rss
+        all_items: true                # báo mọi bài
+      - name: PokeBeach
+        url: https://www.pokebeach.com/feed
+      - name: Reddit r/boston (pokemon)
+        url: https://www.reddit.com/r/boston/search.rss?q=pokemon&restrict_sr=1&sort=new
+        all_items: true
+      - name: Reddit r/PokemonTCG (restock/drawing)
+        url: https://www.reddit.com/r/PokemonTCG/search.rss?q=restock+OR+drawing+OR+raffle&restrict_sr=1&sort=new
