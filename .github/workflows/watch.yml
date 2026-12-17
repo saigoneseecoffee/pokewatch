@@ -3,6 +3,8 @@ name: PokeWatch
 on:
   schedule:
     - cron: "*/15 * * * *"    # mỗi 15 phút (GitHub có thể trễ vài phút)
+  push:
+    paths: ["RUN_TEST"]       # sửa file RUN_TEST là chạy thử
   workflow_dispatch:
     inputs:
       test:
@@ -36,14 +38,14 @@ jobs:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
           BESTBUY_API_KEY: ${{ secrets.BESTBUY_API_KEY }}
         run: |
-          if [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.test }}" = "true" ]; then
+          if [ "${{ github.event_name }}" = "push" ] || { [ "${{ github.event_name }}" = "workflow_dispatch" ] && [ "${{ inputs.test }}" = "true" ]; }; then
             python pokewatch.py --test
           else
             python pokewatch.py
           fi
 
       - name: Save state
-        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.test) }}
+        if: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && !inputs.test) }}
         run: |
           git config user.name "pokewatch-bot"
           git config user.email "pokewatch-bot@users.noreply.github.com"
