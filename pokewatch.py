@@ -16,7 +16,7 @@ import re
 import sys
 import time
 import xml.etree.ElementTree as ET
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -24,7 +24,7 @@ import requests
 import yaml
 
 ROOT = Path(__file__).resolve().parent
-STATE_PATH = ROOT / "state.json"
+STATE_PATH = ROOT / "state.json"   # đổi bằng --state
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36")
 log = logging.getLogger("pokewatch")
@@ -116,6 +116,8 @@ class Ctx:
     s: requests.Session
     match: Matcher
     area: Area
+    state: dict = field(default_factory=dict)
+    notes: list = field(default_factory=list)
 
 
 def hit(key, retailer, title, where="", status="Có hàng", url="", price=None, kind="stock", detail=""):
@@ -132,18 +134,25 @@ def src_target(cfg, ctx: Ctx):
     s, area = ctx.s, ctx.area
     vid = "%032X" % random.getrandbits(128)
     store_id = ""
+    cache = ctx.state.setdefault("target_cache", {})
+    fresh = cache.get("ts", "") >= (now() - timedelta(hours=float(cfg.get("search_every_hours", 6)))).isoformat()
     try:
+        if fresh and cache.get("tcins"):
+            raise StopIteration          # đã có danh sách SP, khỏi tìm cửa hàng
         d = get_json(s, f"{RS}/nearby_stores_v1",
                      params={"key": TGT_KEY, "place": area.zip, "within": area.radius, "limit": 20, "channel": "WEB"})
         store_id = str(dig(d, "data", "nearby_stores", "stores", 0, "store_id", default=""))
-    except Blocked:
-        raise
+    except (Blocked, StopIteration) as e:
+        if isinstance(e, Blocked):
+            raise
     except Exception as e:  # không có store id vẫn tìm được
         log.warning("target nearby_stores lỗi: %s", e)
 
     titles: dict[str, str] = {str(t): "" for t in cfg.get("tcins", [])}
+    if fresh and cache.get("tcins"):
+        titles.update(cache["tcins"])
     searched = 0
-    for q in cfg.get("search_terms", []):
+    for q in ([] if fresh and cache.get("tcins") else cfg.get("search_terms", [])):
         d = get_json(s, f"{RS}/plp_search_v2", params={
             "key": TGT_KEY, "channel": "WEB", "count": 24, "offset": 0, "keyword": q,
             "default_purchasability_filter": "false", "include_sponsored": "false",
@@ -156,8 +165,13 @@ def src_target(cfg, ctx: Ctx):
             if p.get("tcin") and ctx.match.ok(title):
                 titles[str(p["tcin"])] = title
         time.sleep(0.6)
-    if cfg.get("search_terms") and searched == 0 and not cfg.get("tcins"):
-        raise RuntimeError("Tìm kiếm Target trả về 0 sản phẩm — API có thể đã đổi")
+    if not (fresh and cache.get("tcins")):
+        if cfg.get("search_terms") and searched == 0 and not cfg.get("tcins"):
+            raise RuntimeError("Tìm kiếm Target trả về 0 sản phẩm — API có thể đã đổi")
+        cache["tcins"] = {k: v for k, v in titles.items() if v}
+        cache["ts"] = now().isoformat()
+    ctx.notes.append(f"Target: đang canh {len(titles)} sản phẩm khớp"
+                     + (": " + "; ".join(list(filter(None, titles.values()))[:6]) if titles else ""))
 
     hits = []
     for tcin, title in list(titles.items())[: int(cfg.get("max_items", 40))]:
@@ -365,6 +379,15 @@ def discord_send(content: str, embeds: list[dict]):
 
 
 # ---------------------------------------------------------------- state
+def load_env():
+    f = ROOT / ".env"          # dùng trên tablet: DISCORD_WEBHOOK=...
+    if f.exists():
+        for line in f.read_text().splitlines():
+            if "=" in line and not line.strip().startswith("#"):
+                k, v = line.split("=", 1)
+                os.environ.setdefault(k.strip(), v.strip().strip('"'))
+
+
 def load_state() -> dict:
     try:
         st = json.loads(STATE_PATH.read_text())
@@ -384,12 +407,14 @@ def save_state(st: dict):
 
 
 # ---------------------------------------------------------------- main
-def build_sources(cfg: dict):
+def build_sources(cfg: dict, only: str | None = None):
     srcs = cfg.get("sources", {})
     out = []
     for name, fn in (("target", src_target), ("bestbuy", src_bestbuy), ("pages", src_pages)):
-        if srcs.get(name, {}).get("enabled", False):
-            out.append((name, fn, srcs[name]))
+        if (only == name) or (not only and srcs.get(name, {}).get("enabled", False)):
+            out.append((name, fn, srcs.get(name, {})))
+    if only:
+        return out
     fc = srcs.get("feeds", {})
     if fc.get("enabled", False):
         for f in fc.get("urls", []):
@@ -399,18 +424,22 @@ def build_sources(cfg: dict):
     return out
 
 
-def run(test: bool = False) -> int:
+def run(test: bool = False, only: str | None = None, state_path: str | None = None) -> int:
+    global STATE_PATH
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
+    load_env()
+    if state_path:
+        STATE_PATH = ROOT / state_path
     cfg = yaml.safe_load((ROOT / "config.yaml").read_text())
     st = load_state()
     s = requests.Session()
     s.headers.update({"User-Agent": UA, "Accept-Language": "en-US,en;q=0.9"})
-    ctx = Ctx(s, Matcher(cfg["products"]), Area(cfg["area"]))
+    ctx = Ctx(s, Matcher(cfg["products"]), Area(cfg["area"]), st)
     warn_after = int(cfg.get("health", {}).get("warn_after_failures", 8))
     ts = now().isoformat()
 
     alerts, system, report = [], [], []
-    for name, fn, scfg in build_sources(cfg):
+    for name, fn, scfg in build_sources(cfg, only):
         h = st["health"].setdefault(name, {"fails": 0, "warned": False})
         try:
             hits = fn(scfg, ctx)
@@ -454,7 +483,8 @@ def run(test: bool = False) -> int:
             st["available"][name] = cur
 
     if test:
-        discord_send("🧪 **PokéWatch chạy thử** — trạng thái từng nguồn:\n" + "\n".join(report)
+        where = f" ({only}, chạy trên tablet)" if only else ""
+        discord_send(f"🧪 **PokéWatch chạy thử{where}** — trạng thái từng nguồn:\n" + "\n".join(report + ctx.notes)
                      + (f"\n\nĐang có {len(alerts)} mục khớp (lần chạy thật sẽ báo những mục mới)." if alerts else ""), [])
         print("\n".join(report))
         return 0
@@ -486,5 +516,9 @@ def run(test: bool = False) -> int:
     return 0
 
 
+def arg(name):
+    return sys.argv[sys.argv.index(name) + 1] if name in sys.argv else None
+
+
 if __name__ == "__main__":
-    sys.exit(run(test="--test" in sys.argv))
+    sys.exit(run(test="--test" in sys.argv, only=arg("--only"), state_path=arg("--state")))

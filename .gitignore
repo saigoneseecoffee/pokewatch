@@ -1,1 +1,4 @@
 __pycache__/
+.env
+state_target.json
+target.log

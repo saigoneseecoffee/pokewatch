@@ -10,7 +10,7 @@ Chạy bằng GitHub Actions mỗi ~15 phút, miễn phí.
 | Nguồn | Cách kiểm tra | Độ tin cậy |
 |---|---|---|
 | **Best Buy** | API chính thức (cần key miễn phí) | Cao |
-| **Target** | API nội bộ của target.com, xem tồn kho từng cửa hàng | Trung bình — có thể bị chặn |
+| **Target** | Chạy trên tablet Android ở tiệm (GitHub bị Target chặn) — xem `termux/README.md` | Trung bình |
 | **Walmart / Costco / CVS / Pokémon Center** | Dán link sản phẩm cụ thể vào `config.yaml` → `pages` | Thấp — các trang này hay chặn bot |
 | **Tin drop / drawing** | RSS: TCG Drop Radar, PokeBeach, Reddit r/boston, r/PokemonTCG | Cao |
 

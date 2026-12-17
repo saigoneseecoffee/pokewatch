@@ -27,11 +27,12 @@ health:
 
 sources:
   target:
-    enabled: false                     # Target chặn máy GitHub (HTTP 435) — tắt
+    enabled: false                     # Target chặn GitHub (HTTP 435) → chạy trên tablet Android: xem termux/README.md
     search_terms: [pokemon elite trainer box, pokemon booster bundle,
                    pokemon booster, pokemon ultra premium collection]
     tcins: []                          # thêm mã TCIN cụ thể nếu muốn (số trên link target.com/.../A-12345678)
-    max_items: 40
+    max_items: 25
+    search_every_hours: 6            # tìm SP mới 6 tiếng/lần, giữa các lần chỉ kiểm tra tồn kho
 
   bestbuy:
     enabled: true                      # cần secret BESTBUY_API_KEY (miễn phí, developer.bestbuy.com)
