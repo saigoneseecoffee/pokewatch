@@ -21,6 +21,7 @@ products:
 discord:
   ping_everyone_for_instore: true      # @everyone khi có hàng tại cửa hàng
   max_alerts_per_run: 25
+  daily_hour: 8                        # mỗi sáng 8h gửi 1 tin "bot vẫn chạy"
 
 health:
   warn_after_failures: 8               # lỗi liên tiếp ~2 tiếng thì báo nguồn bị chặn/hỏng

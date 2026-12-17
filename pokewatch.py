@@ -19,6 +19,7 @@ import xml.etree.ElementTree as ET
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 import yaml
@@ -509,6 +510,18 @@ def run(test: bool = False, only: str | None = None, state_path: str | None = No
                 dropped += max(0, len(items) - cap)
         if dropped:
             discord_send(f"…và {dropped} mục khác.", [])
+
+    # Lần đầu chạy & mỗi sáng: 1 tin ngắn cho biết bot vẫn sống
+    local = now().astimezone(ZoneInfo("America/New_York"))
+    today = local.strftime("%Y-%m-%d") + (f"|{only}" if only else "")
+    if not st.get("started"):
+        st["started"] = True
+        discord_send(f"👋 **PokéWatch{(' ' + only) if only else ''} bắt đầu theo dõi.** Tin cũ đã được ghi nhận, "
+                     "từ giờ chỉ báo khi có hàng/tin mới.\n" + "\n".join(report), [])
+        st["daily"] = today
+    elif st.get("daily") != today and local.hour >= int(cfg.get("discord", {}).get("daily_hour", 8)):
+        st["daily"] = today
+        discord_send(f"☀️ PokéWatch{(' ' + only) if only else ''} vẫn chạy bình thường:\n" + "\n".join(report), [])
 
     save_state(st)
     print("\n".join(report))
