@@ -1,6 +1,6 @@
 {
  "available": {},
- "daily": "2026-12-29",
+ "daily": "2026-12-30",
  "feeds_seen": {
   "feed:Google News (Massachusetts)|feed:CBMi-wFBVV95cUxOUE1TMTlEcDRTeHhNVmRBS2h3OGVTenUxZDVhLU1zaU9RMDhqUU9zVjRINXJvRmw5cGVYX25HSzhiVU1aa0dOdjNMTy1YdTA1WmJuTUY5ZHdrX3Znc21reG42d1RrVFdQd1hfU09tSUktTE5xUEQwVVA4eFNnNTg1d3F3MWhiMkhXMVFZWXlNYmlJSk1iT3N3ZC1xdkRJZkNkU0NsZXZaVzJsak9XZTI3RFFyNDhUaS1SUXZ0QjlzYXlsR2toS2dWQndoVWhOeUF6R2JVYzRWWlhZN3o5U3FpSUlUTGJHOWxocEFMYVhqTzN3cUNHbFpiWDB0cw": "2026-12-29T22:25:27.503587+00:00",
   "feed:Google News (Massachusetts)|feed:CBMi0AFBVV95cUxNMS0zMEJld1FBNlNfV1dxMnB3aTJNYjVMT0NUUThNU0s4OEtQX1cxXzlDOWU3eng3NDA2cERCZ1ZmS0xVSFBadWlzSWtBZlV2akxFRDBtNEIwU1dUWDN4Yk84VDVZVGQ0Q00tdUttWU9GREY0MVhqRmdkX1pSSEZjbkJwVG1XcUN6dWJnMkdvQTRpMUJoOEtNdlE5NXdENzJxWkdqYnNkQXpZcnhIWld3Z1BPUHByb3lQWVNrYlJJUWlpSEVYNFN4RWJpeWtyZ1dw": "2026-12-18T13:51:23.087967+00:00",
@@ -241,12 +241,14 @@
    "warned": false
   },
   "feed:Google News (Massachusetts)": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=pokemon+cards+(Massachusetts+OR+Boston+OR+Quincy+OR+Braintree+OR+Weymouth)+when:7d&hl=en-US&gl=US&ceid=US:en",
    "seeded": true,
    "warned": false
   },
   "feed:Google News (drawing/restock)": {
-   "fails": 0,
+   "fails": 1,
+   "last_error": "HTTPError: 503 Server Error: Service Unavailable for url: https://news.google.com/rss/search?q=pokemon+tcg+(drawing+OR+restock+OR+preorder+OR+raffle+OR+%22pokemon+center%22)+when:3d&hl=en-US&gl=US&ceid=US:en",
    "seeded": true,
    "warned": false
   },
